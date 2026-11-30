@@ -1,0 +1,14 @@
+# Compilados y configuracion local
+target/
+
+# Configuración local de IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Archivos del sistema Windows
+Thumbs.db
+desktop.ini
+
+# Registros temporales
+*.log
