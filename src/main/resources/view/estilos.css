@@ -1,0 +1,168 @@
+
+/*  Base de todas las ventanas  */
+.root {
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+    -fx-background-color: #f4f1fa;
+}
+
+/*  Encabezado de la vista principal  */
+.encabezado {
+    -fx-background-color: #2d1b4e;
+    -fx-padding: 14 20 14 20;
+    -fx-spacing: 2;
+}
+
+.titulo {
+    -fx-text-fill: #ffd166;
+    -fx-font-size: 24px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo {
+    -fx-text-fill: #e0d7f5;
+    -fx-font-size: 13px;
+}
+
+.titulo-formulario {
+    -fx-text-fill: #2d1b4e;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Contenedores  */
+.panel {
+    -fx-padding: 14 20 14 20;
+    -fx-spacing: 10;
+}
+
+.seccion-tipo {
+    -fx-background-color: white;
+    -fx-border-color: #c9bde6;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10;
+    -fx-spacing: 8;
+}
+
+.etiqueta-campo {
+    -fx-font-weight: bold;
+    -fx-text-fill: #2d1b4e;
+}
+
+.barra-estado {
+    -fx-background-color: #e3dcf2;
+    -fx-text-fill: #2d1b4e;
+    -fx-padding: 8 20 8 20;
+}
+
+/*  Botones  */
+.button {
+    -fx-background-color: #5b3e96;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 6 14 6 14;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #7452b8;
+}
+
+.button:disabled {
+    -fx-opacity: 0.45;
+}
+
+.boton-avanzar {
+    -fx-background-color: #1e8449;
+}
+
+.boton-avanzar:hover {
+    -fx-background-color: #27a35c;
+}
+
+.boton-peligro {
+    -fx-background-color: #c0392b;
+}
+
+.boton-peligro:hover {
+    -fx-background-color: #e74c3c;
+}
+
+.boton-secundario {
+    -fx-background-color: #7d7a8c;
+}
+
+.boton-secundario:hover {
+    -fx-background-color: #9895a8;
+}
+
+/*  Campos deshabilitados (RF6): se ven atenuados  */
+.text-field:disabled,
+.combo-box:disabled {
+    -fx-opacity: 0.45;
+}
+
+
+.table-row-cell.estado-pendiente {
+    -fx-background-color: #fff4cc;
+}
+
+.table-row-cell.estado-pendiente .table-cell {
+    -fx-text-fill: #7a5a00;
+}
+
+.table-row-cell.estado-en-proceso {
+    -fx-background-color: #d6eaff;
+}
+
+.table-row-cell.estado-en-proceso .table-cell {
+    -fx-text-fill: #0b4f8a;
+    -fx-font-weight: bold;
+}
+
+.table-row-cell.estado-finalizada {
+    -fx-background-color: #dcefe0;
+}
+
+.table-row-cell.estado-finalizada .table-cell {
+    -fx-text-fill: #4d6b55;
+    -fx-font-style: italic;
+}
+
+/* Fila seleccionada: color fuerte para saber cuál está elegida */
+.table-row-cell.estado-pendiente:selected,
+.table-row-cell.estado-en-proceso:selected,
+.table-row-cell.estado-finalizada:selected {
+    -fx-background-color: #5b3e96;
+}
+
+.table-row-cell.estado-pendiente:selected .table-cell,
+.table-row-cell.estado-en-proceso:selected .table-cell,
+.table-row-cell.estado-finalizada:selected .table-cell {
+    -fx-text-fill: white;
+}
+
+/* Leyenda de colores bajo la tabla (mismos colores de las filas) */
+.leyenda-pendiente {
+    -fx-background-color: #fff4cc;
+    -fx-text-fill: #7a5a00;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+}
+
+.leyenda-en-proceso {
+    -fx-background-color: #d6eaff;
+    -fx-text-fill: #0b4f8a;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+}
+
+.leyenda-finalizada {
+    -fx-background-color: #dcefe0;
+    -fx-text-fill: #4d6b55;
+    -fx-font-style: italic;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+}
