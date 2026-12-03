@@ -1,22 +1,32 @@
 package app;
 
+import controller.MainController;
+import dao.OrganizadorMySQLDAO;
+import dao.ReservaMySQLDAO;
+import java.io.IOException;
 import javafx.application.Application;
+import javafx.fxml.FXMLLoader;
+import javafx.scene.Parent;
 import javafx.scene.Scene;
-import javafx.scene.control.Label;
-import javafx.scene.layout.StackPane;
 import javafx.stage.Stage;
-
+import repository.ReservaRepository;
 
 public class App extends Application {
-
     @Override
-    public void start(Stage stage) {
-        Label mensaje = new Label("LuzEscena: JavaFX funcionando correctamente");
-        StackPane raiz = new StackPane(mensaje);
-        Scene escena = new Scene(raiz, 520, 200);
-        stage.setTitle("LuzEscena | Prueba de configuración");
-        stage.setScene(escena);
+    public void start(Stage stage) throws IOException {
+        ReservaRepository repositorio = new ReservaRepository(new ReservaMySQLDAO(), new OrganizadorMySQLDAO());
+
+        FXMLLoader loader = new FXMLLoader(App.class.getResource("/view/main-view.fxml"));
+        Parent raiz = loader.load();
+        MainController controlador = loader.getController();
+
+        stage.setTitle("LuzEscena | Reservas de iluminación para eventos");
+        stage.setScene(new Scene(raiz));
+        stage.setMinWidth(900);
+        stage.setMinHeight(560);
         stage.show();
+
+        controlador.setRepositorio(repositorio);
     }
 
     public static void main(String[] args) {
